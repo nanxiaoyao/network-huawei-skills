@@ -4,7 +4,7 @@
 
 面向一线网络运维工程师，覆盖华为 USG6000E 防火墙、S 系列接入/汇聚交换机、CloudEngine 数据中心交换机的常用命令、典型配置场景与故障排查思路。
 
-## 📦 涵盖技能（13 个）
+## 📦 涵盖技能（14 个）
 
 ### 防火墙专属（USG6000E V500/V600）
 | 目录 | 主题 |
@@ -29,6 +29,7 @@
 | `static-route/` | 静态路由 |
 | `interface-config/` | 接口配置（含 Eth-Trunk 链路聚合） |
 | `ospf-config/` | OSPF 动态路由 |
+| `bgp-config/` | BGP 动态路由（EBGP/IBGP / 反射器 / 双 ISP / EVPN 底层） |
 | `vrrp/` | VRRP 网关冗余 |
 
 ### 跨平台工具
@@ -41,7 +42,6 @@
 
 ### 预留待补
 - `backup-restore/` —— 配置备份与恢复（规划中）
-- `bgp-config/` —— BGP 动态路由（场景较少，规划中）
 
 ## 📂 目录结构
 
