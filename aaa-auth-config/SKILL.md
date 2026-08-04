@@ -1,6 +1,7 @@
 ---
 name: aaa-auth-config
 description: This skill should be used when the user asks to configure or troubleshoot AAA (Authentication / Authorization / Accounting) on Huawei S / CE / USG series devices — including 802.1X, MAC authentication, Portal authentication, RADIUS, HWTACACS (TACACS+), local authentication, authentication profiles, free-rule, NAC unified-mode vs common-mode, AAA domains, EAP method selection (CHAP/PAP/EAP), reauthentication, accounting, and authentication failure troubleshooting. Applicable platforms S series switches V200R011C10+ / V200R022C00+ (including S5735S-L24T4S-A), CloudEngine V200R022C00+, USG6000E V500R005C20+ / V600R007C20+.
+# <author: nanxiaoyao>
 ---
 
 # 华为 AAA 认证配置技能 (aaa-auth-config)

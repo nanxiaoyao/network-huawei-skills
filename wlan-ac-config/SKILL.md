@@ -1,6 +1,7 @@
 ---
 name: wlan-ac-config
 description: This skill should be used when the user asks to configure or troubleshoot Huawei AirEngine series APs and AC (Access Controller) WLAN networks. Covers AP onboarding (FIT/FAT/CAPWAP tunnel), SSID/VAP, security (WPA2/WPA3, 802.1X, ACL), roaming (intra-AC/inter-AC), RF management (SmartRadio auto channel/power), spectrum analysis, Mesh, and IoT extension (electronic shelf label / indoor navigation / people asset). Applicable platforms AirEngine 9700S-S / 9700S / 8760 / 6760 / 5760 series APs and AC V200R024C00+. Note the difference between V200R022C00 and later versions on CAPWAP DTLS authentication (closed by default in V200R021C00+).
+# <author: nanxiaoyao>
 ---
 
 # 华为 WLAN AC 配置技能 (wlan-ac-config)

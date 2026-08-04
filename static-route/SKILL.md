@@ -1,6 +1,7 @@
 ---
 name: static-route
 description: This skill should be used when the user asks to configure or troubleshoot static routes on Huawei CloudEngine / S series switches. Covers IPv4/IPv6 static route, default route, route preference, recursive routing, BFD/NQA linkage for fast failover, floating static route, and permanent advertisement. Applicable platforms S1720/S2700/S5700/S6720 V200R011C10+ and CloudEngine 5800-9800 V200R022C00+.
+# <author: nanxiaoyao>
 ---
 
 # 华为交换机静态路由配置技能 (static-route)

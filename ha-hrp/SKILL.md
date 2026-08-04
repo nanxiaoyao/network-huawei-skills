@@ -1,6 +1,7 @@
 ---
 name: ha-hrp
 description: This skill should be used when the user asks to configure or troubleshoot Huawei USG6000E firewall hot-standby (HRP/VGMP/VRRP) dual-system backup. Covers active/standby, load-balancing, layer-2 transparent, mirror-mode, and virtual-system HA scenarios. Applicable platforms USG6000E V600R007C20+ and USG6000/USG9500/NGFW Module V500R005C20+ (CLI syntax identical between versions).
+# <author: nanxiaoyao>
 ---
 
 # 华为 USG 双机热备配置技能 (ha-hrp)

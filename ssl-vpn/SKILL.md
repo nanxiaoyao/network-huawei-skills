@@ -1,6 +1,7 @@
 ---
 name: ssl-vpn
 description: This skill should be used when the user asks to configure or troubleshoot Huawei USG SSL VPN for mobile/remote workers. Covers virtual gateway, network extension (full tunnel), web proxy, file sharing, port forwarding, authentication (local/AD/LDAP/RADIUS), and SecoClient deployment. Applicable platforms USG6000E V600R007C20+ and USG6000/USG9500/NGFW Module V500R005C20+ (note version differences below).
+# <author: nanxiaoyao>
 ---
 
 # 华为 USG SSL VPN 配置技能 (ssl-vpn)

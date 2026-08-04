@@ -1,6 +1,7 @@
 ---
 name: ipsec-vpn
 description: This skill should be used when the user asks to configure or troubleshoot IPSec VPN tunnels on Huawei USG6000E series firewalls. Covers IKEv1/IKEv2 negotiation, IPSec SA, pre-shared key and certificate authentication, point-to-point and template mode, smart-link multi-link, NAT traversal, and L2L scenarios. Applicable platforms USG6000E V600R007C20+ and USG6000/USG9500/NGFW Module V500R005C20+ (CLI syntax identical between versions).
+# <author: nanxiaoyao>
 ---
 
 # 华为 USG IPSec VPN 配置技能 (ipsec-vpn)

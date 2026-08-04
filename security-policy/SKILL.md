@@ -1,6 +1,7 @@
 ---
 name: security-policy
 description: This skill should be used when the user asks to configure, inspect, or troubleshoot security policies on Huawei USG6000E series firewalls (USG6300E/6500E/6600E/6680E/6712E/6716E). Covers rule creation (source/destination zone, address, service, application, user), default action, policy groups, logging, content security profiles, and policy hit statistics. Applicable platforms USG6000E V600R007C20+ and USG6000/USG9500/NGFW Module V500R005C20+ (CLI syntax identical between versions).
+# <author: nanxiaoyao>
 ---
 
 # 华为 USG 安全策略配置技能 (security-policy)

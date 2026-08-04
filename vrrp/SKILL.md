@@ -1,6 +1,7 @@
 ---
 name: vrrp
 description: This skill should be used when the user asks to configure or troubleshoot VRRP (Virtual Router Redundancy Protocol) on Huawei CloudEngine / S series switches as gateway redundancy. Covers VRRPv2 (IPv4) / VRRPv3 (IPv4/IPv6), backup group, priority, preempt, track interface/BFD/NQA linkage, virtual IP ping, management VRRP, and load balancing with multiple groups. Applicable platforms S/CE switches (V200R011C10+/V200R022C00+) and USG firewalls (V500R005C20+/V600R007C20+).
+# <author: nanxiaoyao>
 ---
 
 # 华为交换机 VRRP 配置技能 (vrrp)

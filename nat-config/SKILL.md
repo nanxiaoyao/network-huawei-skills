@@ -1,6 +1,7 @@
 ---
 name: nat-config
 description: This skill should be used when the user asks to configure, inspect, or troubleshoot NAT on Huawei USG6000E series firewalls. Covers source NAT (NAT-policy / NAPT / Easy-IP), destination NAT (NAT Server), bidirectional NAT, NAT64/NAT46, and CGN scenarios. Applicable platforms USG6000E V600R007C20+ and USG6000/USG9500/NGFW Module V500R005C20+ (CLI syntax identical between versions).
+# <author: nanxiaoyao>
 ---
 
 # 华为 USG NAT 配置技能 (nat-config)

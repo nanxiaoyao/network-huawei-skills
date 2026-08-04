@@ -1,6 +1,7 @@
 ---
 name: ospf-config
 description: This skill should be used when the user asks to configure or troubleshoot OSPF on Huawei switches (S1720/S2700/S5700/S6720 V200R011C10+ and CloudEngine 5800-9800 V200R022C00+) or USG firewalls. Covers multi-area OSPF, VLANIF-based OSPF on switches, DR/BDR election, Stub/NSSA areas, route import, route summarization, OSPF-BFD linkage, OSPF GR, and IP FRR. Applicable to both switch (VLANIF interface) and firewall (Layer-3 interface) scenarios.
+# <author: nanxiaoyao>
 ---
 
 # 华为交换机/防火墙 OSPF 配置技能 (ospf-config)

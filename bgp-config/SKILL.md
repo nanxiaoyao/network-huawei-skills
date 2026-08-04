@@ -12,6 +12,7 @@ trigger:
   - VXLAN BGP
   - AS 号
   - peer as-number
+# <author: nanxiaoyao>
 ---
 
 # BGP 动态路由配置（华为）

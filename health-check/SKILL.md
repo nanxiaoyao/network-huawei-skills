@@ -1,6 +1,7 @@
 ---
 name: health-check
 description: This skill should be used when the user asks to perform a comprehensive health check / inspection on Huawei VRP network devices (routers, switches, firewalls), including version, CPU, memory, interface, routing, log, and environment status. Use when the user says "巡检某台设备", "做个体检", "查一下设备状态", "health check", "inspection report".
+# <author: nanxiaoyao>
 ---
 
 # 华为设备综合巡检技能 (health-check)

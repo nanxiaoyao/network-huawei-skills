@@ -1,6 +1,7 @@
 ---
 name: attack-defense
 description: This skill should be used when the user asks to configure or troubleshoot Huawei USG6000E firewall attack defense features. Covers Anti-DDoS (SYN/UDP/HTTP flood), single-packet attack defense, URPF source-address validation, per-IP connection rate limiting, traffic-based dynamic CAR, and SACG admission control linkage. Applicable platforms USG6000E V600R007C20+ and USG6000/USG9500/NGFW Module V500R005C20+ (CLI syntax identical between versions).
+# <author: nanxiaoyao>
 ---
 
 # 华为 USG 攻击防范配置技能 (attack-defense)
