@@ -4,7 +4,7 @@
 
 面向一线网络运维工程师，覆盖华为 USG6000E 防火墙、S 系列接入/汇聚交换机、CloudEngine 数据中心交换机的常用命令、典型配置场景与故障排查思路。
 
-## 📦 涵盖技能（14 个）
+## 📦 涵盖技能（16 个）
 
 ### 防火墙专属（USG6000E V500/V600）
 | 目录 | 主题 |
@@ -21,6 +21,7 @@
 | :--- | :--- |
 | `stack-istack/` | 堆叠（S 系列 iStack / CE 系列 Stack） |
 | `mirror/` | 端口镜像 |
+| `wlan-ac-config/` | 无线 AC 配置（AirEngine 9700S-S / 9700S / 8760 / 6760 / 5760，AC V200R024C00+） |
 
 ### 防火墙 + 交换机 通用
 | 目录 | 主题 |
@@ -31,6 +32,7 @@
 | `ospf-config/` | OSPF 动态路由 |
 | `bgp-config/` | BGP 动态路由（EBGP/IBGP / 反射器 / 双 ISP / EVPN 底层） |
 | `vrrp/` | VRRP 网关冗余 |
+| `aaa-auth-config/` | AAA 认证（802.1X / RADIUS / HWTACACS / 认证模板） |
 
 ### 跨平台工具
 | 目录 | 主题 |
